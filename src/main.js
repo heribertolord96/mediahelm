@@ -67,7 +67,14 @@ const strings = {
     footer_portfolio: 'Portfolio',
     footer_copy:
       '© MediaHelm. Not affiliated with Google, YouTube, Netflix, or Chromecast trademarks beyond fair use of device compatibility.',
-  },
+  
+      cta_badge: "Early Access · Closed Circle",
+      cta_desc: "Be part of the first wave shaping MediaHelm on LAN & Wi‑Fi. Join the group to unlock access, then opt in from Android or the web — zero obligations, explore at your own pace.",
+      cta_group: "Join Early Access Group",
+      cta_android: "Join on Android",
+      cta_web: "Join on the Web",
+      cta_note: "First-wave members help spot rough edges early — no checklists required. Free donationware, no ads, no account.",
+    },
   es: {
     nav_features: 'Funciones',
     nav_how: 'Cómo funciona',
@@ -132,7 +139,19 @@ const strings = {
     footer_portfolio: 'Portafolio',
     footer_copy:
       '© MediaHelm. No afiliado a Google, YouTube, Netflix ni marcas Chromecast más allá del uso legítimo de compatibilidad.',
-  },
+ 
+ 
+ 
+      cta_badge: "Acceso Anticipado · Círculo Cerrado",
+      cta_desc: "Forma parte de la primera ola dando forma a MediaHelm en LAN y Wi‑Fi. Únete al grupo para habilitar el acceso y entra desde Android o la web — sin obligaciones, a tu ritmo.",
+      cta_group: "Unirme al Grupo de Acceso",
+      cta_android: "Entrar en Android",
+      cta_web: "Entrar en la Web",
+      cta_note: "Quienes entran primero ayudan a pulir detalles temprano — sin tareas ni listas. Donationware gratis, sin anuncios ni cuenta.",
+    },
+
+
+
 }
 
 function detectLang() {
